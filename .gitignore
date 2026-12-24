@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+
+# Archives and generated files
+*.zip
+calib_images/
+model_cache/
+/2025/*.png
+/2026/*.png
